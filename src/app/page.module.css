@@ -1,0 +1,566 @@
+
+.page {
+  min-height: 100vh;
+  overflow: hidden;
+  color: #20352e;
+  background: #ffffff;
+}
+
+.hero {
+  position: relative;
+  padding: 76px 24px 82px;
+  background: linear-gradient(120deg, #f0faf5 0%, #f8fcf9 60%, #e5f5ec 100%);
+}
+
+.heroContainer {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 0.95fr;
+  align-items: center;
+  gap: 64px;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow,
+.sectionEyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #16856b;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.eyebrow {
+  padding: 10px 14px;
+  border: 1px solid #d5ebdf;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.heroContent h1 {
+  max-width: 600px;
+  margin: 25px 0 20px;
+  color: #203a30;
+  font-size: clamp(40px, 5vw, 65px);
+  font-weight: 800;
+  line-height: 1.09;
+  letter-spacing: -2.6px;
+}
+
+.heroContent h1 span {
+  color: #16856b;
+}
+
+.heroDescription {
+  max-width: 510px;
+  margin: 0;
+  color: #63756c;
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.primaryButton,
+.secondaryButton {
+  min-height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 22px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 750;
+  text-decoration: none;
+  transition:
+    transform 180ms ease,
+    background 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.primaryButton {
+  color: #ffffff;
+  background: #16856b;
+  box-shadow: 0 8px 20px rgba(22, 133, 107, 0.16);
+}
+
+.primaryButton:hover {
+  transform: translateY(-2px);
+  background: #106e58;
+  box-shadow: 0 12px 24px rgba(22, 133, 107, 0.2);
+}
+
+.secondaryButton {
+  color: #2c5d4b;
+  border: 1px solid #cbded2;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.secondaryButton:hover {
+  transform: translateY(-2px);
+  background: #ffffff;
+}
+
+.heroHighlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+  margin-top: 38px;
+}
+
+.heroHighlights > div {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.highlightIcon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  color: #16856b;
+  border-radius: 12px;
+  background: #dff3e8;
+}
+
+.heroHighlights strong,
+.heroHighlights small {
+  display: block;
+}
+
+.heroHighlights strong {
+  margin-bottom: 4px;
+  color: #294438;
+  font-size: 12px;
+}
+
+.heroHighlights small {
+  color: #718078;
+  font-size: 11px;
+}
+
+.heroVisual {
+  position: relative;
+  min-width: 0;
+}
+
+.imageFrame {
+  position: relative;
+  min-height: 440px;
+  overflow: hidden;
+  border: 8px solid rgba(255, 255, 255, 0.85);
+  border-radius: 28px;
+  background: #dcefe3;
+  box-shadow: 0 25px 60px rgba(37, 82, 61, 0.15);
+}
+
+.heroImage {
+  object-fit: cover;
+  object-position: center;
+}
+
+.imageBadge {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 17px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 10px 30px rgba(32, 53, 46, 0.12);
+}
+
+.badgeIcon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  color: #16856b;
+  border-radius: 12px;
+  background: #e0f4e8;
+}
+
+.imageBadge strong,
+.imageBadge small {
+  display: block;
+}
+
+.imageBadge strong {
+  margin-bottom: 4px;
+  color: #294438;
+  font-size: 13px;
+}
+
+.imageBadge small {
+  color: #748279;
+  font-size: 11px;
+}
+
+.decorativeCircle {
+  position: absolute;
+  top: -24px;
+  right: -24px;
+  z-index: 0;
+  width: 110px;
+  height: 110px;
+  border: 18px solid rgba(80, 175, 128, 0.13);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.benefitsSection {
+  padding: 36px 24px;
+  border-bottom: 1px solid #edf3ef;
+  background: #ffffff;
+}
+
+.benefitsContainer {
+  width: 100%;
+  max-width: 1120px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  margin: 0 auto;
+}
+
+.benefitCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.benefitIcon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  color: #16856b;
+  border-radius: 14px;
+  background: #e8f7ee;
+}
+
+.benefitCard h2 {
+  margin: 2px 0 7px;
+  color: #2b4236;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.benefitCard p {
+  margin: 0;
+  color: #758078;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.servicesSection {
+  padding: 88px 24px 96px;
+  background: #ffffff;
+  scroll-margin-top: 30px;
+}
+
+.sectionHeading {
+  max-width: 680px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.sectionHeading h2,
+.appointmentIntro h2 {
+  margin: 15px 0 13px;
+  color: #203a30;
+  font-size: clamp(29px, 4vw, 42px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1.1px;
+}
+
+.sectionHeading > p,
+.appointmentIntro > p {
+  margin: 0;
+  color: #718078;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.servicesGrid {
+  width: 100%;
+  max-width: 1120px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin: 0 auto;
+}
+
+.serviceCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 255px;
+  padding: 25px 22px;
+  border: 1px solid #e4eee7;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(35, 73, 52, 0.035);
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.serviceCard:hover {
+  transform: translateY(-5px);
+  border-color: #b7dfc6;
+  box-shadow: 0 16px 34px rgba(35, 73, 52, 0.08);
+}
+
+.serviceIcon {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  color: #16856b;
+  border-radius: 14px;
+  background: #e5f5eb;
+}
+
+.serviceCard h3 {
+  margin: 19px 0 8px;
+  color: #294438;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.serviceCard > p {
+  margin: 0 0 15px;
+  color: #758078;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.serviceDuration {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: auto;
+  color: #758078;
+  font-size: 12px;
+}
+
+.serviceLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 17px;
+  color: #16856b;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.serviceLink:hover {
+  color: #106e58;
+}
+
+.appointmentSection {
+  padding: 85px 24px 95px;
+  background: #f0faf5;
+  scroll-margin-top: 24px;
+}
+
+.appointmentIntro {
+  max-width: 680px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.appointmentSection > section {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.footer {
+  padding: 28px 24px;
+  border-top: 1px solid #e9f0eb;
+  background: #ffffff;
+}
+
+.footerContent {
+  width: 100%;
+  max-width: 1120px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin: 0 auto;
+}
+
+.footerLogo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #16856b;
+  font-size: 21px;
+  font-weight: 850;
+  text-decoration: none;
+}
+
+.footerContent p {
+  margin: 0;
+  color: #718078;
+  font-size: 13px;
+}
+
+.footerContent > span {
+  color: #89948d;
+  font-size: 12px;
+}
+
+@media (max-width: 1000px) {
+  .heroContainer {
+    gap: 36px;
+  }
+
+  .heroContent h1 {
+    font-size: clamp(39px, 5vw, 53px);
+  }
+
+  .imageFrame {
+    min-height: 390px;
+  }
+
+  .servicesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .benefitsContainer {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero {
+    padding: 50px 20px 58px;
+  }
+
+  .heroContainer {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .heroContent h1 {
+    max-width: 560px;
+    font-size: clamp(39px, 10vw, 56px);
+    letter-spacing: -1.8px;
+  }
+
+  .heroDescription {
+    font-size: 15px;
+  }
+
+  .heroHighlights {
+    gap: 18px;
+  }
+
+  .imageFrame {
+    min-height: 340px;
+  }
+
+  .benefitsSection {
+    padding: 30px 20px;
+  }
+
+  .benefitsContainer {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .servicesSection {
+    padding: 65px 20px 70px;
+  }
+
+  .servicesGrid {
+    gap: 14px;
+  }
+
+  .serviceCard {
+    min-height: 255px;
+    padding: 20px 16px;
+  }
+
+  .appointmentSection {
+    padding: 65px 16px 70px;
+  }
+
+  .footerContent {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 420px) {
+  .heroActions {
+    flex-direction: column;
+  }
+
+  .primaryButton,
+  .secondaryButton {
+    width: 100%;
+  }
+
+  .heroHighlights {
+    flex-direction: column;
+  }
+
+  .imageFrame {
+    min-height: 290px;
+  }
+
+  .imageBadge {
+    right: 10px;
+    bottom: 10px;
+    padding: 10px;
+  }
+
+  .servicesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .serviceCard {
+    min-height: auto;
+  }
+
+  .serviceLink {
+    margin-top: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .primaryButton,
+  .secondaryButton,
+  .serviceCard {
+    transition: none;
+  }
+}
